@@ -1,0 +1,1573 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mind Activation Studio — Morning Mind Activation Program</title>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#07010A',
+            deepViolet: '#2B0F6B',
+            plumDark: '#2E074D',
+            berryDark: '#340533',
+            amberGlow: '#F59E0B',
+            amberBright: '#FBBF24',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    /* Deep Purple Obsidian Aesthetic */
+    body {
+      background-color: #07010A;
+      background-image:
+        radial-gradient(circle at 12% 12%, rgba(43, 15, 107, 0.72) 0%, transparent 48%),
+        radial-gradient(circle at 88% 18%, rgba(52, 5, 51, 0.65) 0%, transparent 45%),
+        radial-gradient(circle at 52% 92%, rgba(46, 7, 77, 0.78) 0%, transparent 55%),
+        linear-gradient(135deg, #07010A 0%, #190633 42%, #2E074D 78%, #340533 100%);
+      background-attachment: fixed;
+      color: #F4F0FA;
+      font-family: 'Inter', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Glassmorphic Panels */
+    .glass-panel {
+      background: rgba(15, 5, 28, 0.68);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    }
+
+    .glass-subpanel {
+      background: rgba(9, 2, 18, 0.58);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .step-pill {
+      background: rgba(17, 6, 33, 0.62);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: all 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .step-pill:hover {
+      border-color: rgba(251, 191, 36, 0.4);
+      background: rgba(34, 12, 64, 0.75);
+    }
+    .step-pill.active {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.18), rgba(139, 92, 246, 0.22));
+      border-color: rgba(251, 191, 36, 0.65);
+      box-shadow: 0 0 22px rgba(245, 158, 11, 0.18);
+    }
+
+    /* Warm Amber Primary Action Button */
+    .amber-btn {
+      background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+      color: #07010A;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+    .amber-btn:hover {
+      box-shadow: 0 0 24px rgba(245, 158, 11, 0.45);
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+    }
+    .amber-btn:active {
+      transform: translateY(0);
+    }
+
+    /* Custom Checkbox */
+    .custom-check {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 5px;
+      border: 1.5px solid rgba(255, 255, 255, 0.3);
+      background: rgba(7, 1, 10, 0.65);
+      cursor: pointer;
+      display: inline-grid;
+      place-content: center;
+      transition: all 0.18s ease;
+      flex-shrink: 0;
+    }
+    .custom-check:checked {
+      background: linear-gradient(135deg, #F59E0B, #FBBF24);
+      border-color: transparent;
+      box-shadow: 0 0 10px rgba(245, 158, 11, 0.5);
+    }
+    .custom-check:checked::after {
+      content: "";
+      width: 9px;
+      height: 5px;
+      border-left: 2px solid #07010A;
+      border-bottom: 2px solid #07010A;
+      transform: rotate(-45deg) translate(1px, -1px);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 5px; height: 5px; }
+    ::-webkit-scrollbar-track { background: rgba(7, 1, 10, 0.4); }
+    ::-webkit-scrollbar-thumb { background: rgba(245, 158, 11, 0.35); border-radius: 9999px; }
+
+    /* Step 1: Kinetic Beat Ring */
+    @keyframes beatPulse {
+      0%, 100% { transform: scale(0.93); opacity: 0.35; }
+      50% { transform: scale(1.07); opacity: 0.9; }
+    }
+    .beat-ring-active {
+      animation: beatPulse 1.2s ease-in-out infinite;
+    }
+
+    /* Step 2: Amber Top-Off Flash */
+    @keyframes amberFlash {
+      0% { transform: scale(0.95); opacity: 0.95; }
+      100% { transform: scale(1.38); opacity: 0; }
+    }
+    .amber-flash-ring {
+      animation: amberFlash 0.85s ease-out forwards;
+    }
+
+    /* Step 3: Panoramic Horizon Rings */
+    @keyframes expandHorizon {
+      0% { transform: scale(0.45); opacity: 0; }
+      20% { opacity: 0.5; }
+      100% { transform: scale(1.6); opacity: 0; }
+    }
+    .horizon-ring {
+      transform-origin: center;
+      animation: expandHorizon 7.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+    }
+    .horizon-ring-delay-1 { animation-delay: 2.5s; }
+    .horizon-ring-delay-2 { animation-delay: 5s; }
+
+    @keyframes peripheralGlow {
+      0%, 100% { opacity: 0.28; transform: scale(0.95); }
+      50% { opacity: 0.9; transform: scale(1.1); }
+    }
+    .peripheral-marker {
+      animation: peripheralGlow 4.5s ease-in-out infinite;
+    }
+
+    /* Step 4: Steady Amber Focal Dot */
+    .focal-dot {
+      background: radial-gradient(circle, #FEF3C7 0%, #FBBF24 45%, #F59E0B 72%, rgba(245, 158, 11, 0.2) 88%, transparent 100%);
+      box-shadow: 0 0 28px rgba(245, 158, 11, 0.72), 0 0 65px rgba(245, 158, 11, 0.28);
+    }
+
+    /* Zen Mode Overlay */
+    .zen-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: #07010A;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body class="min-h-screen lg:h-screen lg:overflow-hidden flex flex-col selection:bg-amber-500/30 selection:text-white">
+
+  <!-- MAIN SINGLE-SCREEN SHELL -->
+  <div class="w-full max-w-6xl mx-auto px-3 sm:px-5 py-2.5 sm:py-3 flex-1 flex flex-col gap-2.5 min-h-0">
+
+    <!-- 1. COMPACT TOP HEADER -->
+    <header class="flex flex-wrap items-center justify-between gap-2 shrink-0">
+      <div class="flex items-center gap-2.5">
+        <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-amberGlow to-amberBright p-[1px] shadow-lg shadow-amberGlow/25">
+          <div class="w-full h-full rounded-[11px] bg-obsidian flex items-center justify-center">
+            <svg class="w-4 h-4 text-amberBright" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="12" cy="12" r="4" fill="currentColor" fill-opacity="0.25"/>
+              <path d="M12 2v2.5M12 19.5V22M4.93 4.93l1.8 1.8M17.27 17.27l1.8 1.8M2 12h2.5M19.5 12H22M4.93 19.07l1.8-1.8M17.27 6.73l1.8-1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+        <div>
+          <h1 class="text-sm sm:text-base font-semibold tracking-tight text-white leading-tight">Mind Activation Studio</h1>
+          <p class="text-[11px] text-purple-200/60 hidden sm:block">10-Minute Morning Protocol • Flip Your "On Switch"</p>
+        </div>
+      </div>
+
+      <!-- Right Controls: Progress, Sound, Reset -->
+      <div class="flex items-center gap-2">
+        <div class="flex items-center gap-2 px-3 py-1 rounded-xl glass-subpanel text-xs">
+          <span class="w-2 h-2 rounded-full bg-amberGlow shadow-[0_0_8px_#F59E0B]"></span>
+          <span id="progressBadge" class="font-semibold text-amberBright">0/5 Completed</span>
+        </div>
+
+        <button id="muteBtn" type="button" title="Toggle Web Audio Chimes"
+          class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl glass-subpanel hover:border-amberGlow/40 text-xs text-purple-100 transition">
+          <svg id="soundOnIcon" class="w-3.5 h-3.5 text-amberBright" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" stroke-linejoin="round"/>
+            <path d="M15.54 8.46a5 5 0 010 7.07M19.07 4.93a10 10 0 010 14.14" stroke-linecap="round"/>
+          </svg>
+          <svg id="soundOffIcon" class="w-3.5 h-3.5 text-purple-300/45 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" stroke-linejoin="round"/>
+            <line x1="23" y1="9" x2="17" y2="15" stroke-linecap="round"/>
+            <line x1="17" y1="9" x2="23" y2="15" stroke-linecap="round"/>
+          </svg>
+          <span id="muteLabel" class="hidden sm:inline">Chimes On</span>
+        </button>
+
+        <button id="resetDayBtn" type="button"
+          class="px-2.5 py-1.5 rounded-xl glass-subpanel hover:border-rose-400/50 hover:text-rose-200 text-xs text-purple-200/80 transition">
+          Reset
+        </button>
+      </div>
+    </header>
+
+    <!-- 2. GROUPED HEMISPHERIC ARC STEPPER -->
+    <section aria-label="Hemispheric Arc Stepper" class="shrink-0 flex flex-col gap-1.5">
+      <!-- Arc Group Labels (Desktop 5-col aligned) -->
+      <div class="hidden sm:grid grid-cols-5 gap-2 text-[10px] font-semibold uppercase tracking-wider px-1">
+        <div class="col-span-3 flex items-center gap-2 text-purple-200/75">
+          <span id="arcBadgeRight" class="px-2 py-0.5 rounded-full bg-white/5 border border-white/10 transition">Right: Broad / Embodied</span>
+          <div class="h-px flex-1 bg-gradient-to-r from-purple-400/35 to-transparent"></div>
+        </div>
+        <div class="col-span-1 flex items-center gap-1.5 text-purple-200/75">
+          <span id="arcBadgeLeft" class="px-2 py-0.5 rounded-full bg-white/5 border border-white/10 truncate transition">Left: Narrow</span>
+        </div>
+        <div class="col-span-1 flex items-center gap-1.5 text-purple-200/75">
+          <span id="arcBadgePrefrontal" class="px-2 py-0.5 rounded-full bg-white/5 border border-white/10 truncate transition">Prefrontal</span>
+        </div>
+      </div>
+
+      <!-- 5 Clickable Step Pills -->
+      <div id="stepperBar" class="grid grid-cols-2 sm:grid-cols-5 gap-1.5 sm:gap-2">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+
+    <!-- 3. MAIN SPLIT-PANE STAGE -->
+    <main class="glass-panel rounded-3xl p-3.5 sm:p-5 flex-1 min-h-0 flex flex-col justify-between gap-3 overflow-hidden">
+      <!-- Stage Header: Title, Arc Mode, Global Timer Controls -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-white/10 shrink-0">
+        <div class="min-w-0">
+          <div class="flex items-center gap-2">
+            <span id="stepNumberBadge" class="text-[11px] font-semibold uppercase tracking-wider text-amberBright">Step 1 of 5</span>
+            <span class="text-white/20">•</span>
+            <span id="stepModeBadge" class="text-[11px] text-purple-200/80 truncate">Right: Broad / Embodied</span>
+          </div>
+          <h2 id="stepTitle" class="text-base sm:text-lg font-semibold text-white tracking-tight truncate">Kinetic State Shift</h2>
+        </div>
+
+        <!-- Timer & Primary Controls -->
+        <div class="flex items-center gap-2">
+          <div class="px-3 py-1 rounded-xl bg-obsidian/85 border border-white/10">
+            <span id="timerDisplay" class="font-mono text-lg sm:text-xl font-semibold tracking-wider text-white tabular-nums">02:00</span>
+          </div>
+          <button id="timerToggleBtn" type="button" class="amber-btn px-4 py-1.5 rounded-xl text-xs sm:text-sm font-semibold shadow-lg">
+            <span id="timerToggleText">Start</span>
+          </button>
+          <button id="timerResetBtn" type="button" title="Reset Step Timer"
+            class="p-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-purple-200 transition">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 12a9 9 0 109-9 9.75 9.75 0 00-6.74 2.74L3 8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M3 3v5h5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- DYNAMIC SPLIT-PANE CONTENT -->
+      <div id="stepStage" class="flex-1 min-h-0 flex flex-col justify-center overflow-y-auto lg:overflow-hidden pr-0.5">
+        <!-- Rendered per stage -->
+      </div>
+
+      <!-- Stage Footer: Check-off + Prev/Next -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-white/10 shrink-0">
+        <label class="flex items-center gap-2.5 cursor-pointer select-none px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 transition">
+          <input id="stageCompleteCheckbox" type="checkbox" class="custom-check" />
+          <span class="text-xs font-medium text-purple-100">Mark Stage Complete</span>
+        </label>
+
+        <div class="hidden md:flex items-center gap-3 text-[11px] text-purple-200/45">
+          <span><kbd class="px-1.5 py-0.5 rounded bg-white/10 text-purple-100">Space</kbd> Start/Pause</span>
+          <span><kbd class="px-1.5 py-0.5 rounded bg-white/10 text-purple-100">←</kbd> <kbd class="px-1.5 py-0.5 rounded bg-white/10 text-purple-100">→</kbd> Switch Stage</span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <button id="prevStepBtn" type="button"
+            class="px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-medium text-purple-100 disabled:opacity-30 disabled:pointer-events-none transition">
+            ← Previous
+          </button>
+          <button id="nextStepBtn" type="button"
+            class="px-3.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-medium text-white disabled:opacity-30 disabled:pointer-events-none transition">
+            Next Stage →
+          </button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- COMPLETION MODAL ("On Switch" Active) -->
+  <div id="completionModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+    <div class="glass-panel rounded-3xl max-w-lg w-full p-6 border border-amberGlow/50 shadow-2xl relative">
+      <button id="closeCompletionBtn" type="button" class="absolute top-4 right-4 p-2 rounded-xl bg-white/5 hover:bg-white/10 text-purple-200">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/></svg>
+      </button>
+
+      <div class="flex items-center gap-3.5 mb-4">
+        <div class="w-12 h-12 rounded-2xl bg-amberGlow/20 border border-amberGlow/60 flex items-center justify-center text-amberBright shadow-[0_0_24px_rgba(245,158,11,0.35)]">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold text-white">Your "On Switch" Is Active</h3>
+          <p id="completionTimestamp" class="text-xs text-amberBright/90">All 5 stages completed today</p>
+        </div>
+      </div>
+
+      <p class="text-xs text-purple-200/80 mb-4 leading-relaxed">
+        You've transitioned smoothly from embodied broad awareness to narrow focus and executive clarity. You're ready for deep work.
+      </p>
+
+      <div class="rounded-2xl bg-obsidian/80 border border-white/10 p-4 mb-5">
+        <div class="text-[10px] uppercase tracking-wider text-amberBright/80 font-semibold mb-1">Your Primary Outcome (Next 60–90 Min)</div>
+        <p id="summaryOutcome" class="text-sm text-white font-medium">No outcome entered yet.</p>
+      </div>
+
+      <div class="flex items-center justify-end gap-2.5">
+        <button id="modalCopyBtn" type="button" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-medium text-white transition">
+          Copy Summary
+        </button>
+        <button id="modalDoneBtn" type="button" class="amber-btn px-5 py-2 rounded-xl text-xs font-semibold">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESET CONFIRMATION MODAL -->
+  <div id="resetModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+    <div class="glass-panel rounded-3xl max-w-sm w-full p-5 border border-white/15">
+      <h3 class="text-base font-semibold text-white mb-1.5">Reset Today's Progress?</h3>
+      <p class="text-xs text-purple-200/75 mb-4 leading-relaxed">This clears all 5 check-offs, resets timers, and clears today's Cognitive Ignition notes.</p>
+      <div class="flex justify-end gap-2">
+        <button id="cancelResetBtn" type="button" class="px-3.5 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 text-xs text-purple-200">Cancel</button>
+        <button id="confirmResetBtn" type="button" class="px-3.5 py-1.5 rounded-xl bg-rose-500/85 hover:bg-rose-500 text-xs font-semibold text-white">Reset Day</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full bg-obsidian/95 border border-amberGlow/60 text-xs font-medium text-white shadow-xl opacity-0 pointer-events-none transition-opacity duration-250">
+    Copied!
+  </div>
+
+  <!-- ZEN MODE OVERLAY (STAGE 3) -->
+  <div id="zenOverlay" class="zen-overlay hidden">
+    <div class="absolute top-5 right-5 flex items-center gap-3 z-10">
+      <span id="zenTimerDisplay" class="font-mono text-lg text-amberBright/90 tabular-nums">02:00</span>
+      <button id="exitZenBtn" type="button" class="px-4 py-1.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-xs text-white transition">
+        Exit Zen Mode
+      </button>
+    </div>
+    <div id="zenVisualHost" class="w-full h-full flex items-center justify-center p-6"></div>
+    <p class="absolute bottom-7 text-xs text-purple-200/55 tracking-wide text-center px-4">
+      Soften your gaze • Take in both the far left and far right glowing edges simultaneously
+    </p>
+  </div>
+
+  <script>
+    /**
+     * Mind Activation Studio — Single-File Interactive Engine
+     * Features:
+     *  - Daily localStorage persistence keyed by YYYY-MM-DD
+     *  - Synthesized Web Audio API chimes (phase transitions + timer completion)
+     *  - Real-time SVG & Phase Timeline Bar animations for Stage 2 breathing
+     *  - Independent 2:00 Sprint Timer & Example Drawer for Stage 5 Brain Dump
+     */
+
+    // =========================================================================
+    // 1. PROTOCOL CONFIGURATION
+    // =========================================================================
+    const STEPS = [
+      { id: 0, shortTitle: 'Kinetic Shift', title: 'Kinetic State Shift', duration: 120, arc: 'right', mode: 'Right: Broad / Embodied' },
+      { id: 1, shortTitle: 'Breath Calibration', title: 'Autonomic Breath Calibration', duration: 120, arc: 'right', mode: 'Right: Broad / Embodied' },
+      { id: 2, shortTitle: 'Panoramic Vision', title: 'Panoramic Visual Widening', duration: 120, arc: 'right', mode: 'Right: Broad / Embodied' },
+      { id: 3, shortTitle: 'Oculomotor Focus', title: 'Oculomotor Narrowing', duration: 60, arc: 'left', mode: 'Left: Narrow / Analytical' },
+      { id: 4, shortTitle: 'Cognitive Ignition', title: 'Cognitive Ignition', duration: 180, arc: 'prefrontal', mode: 'Prefrontal Integration' }
+    ];
+
+    const KINETIC_EXERCISES = {
+      crosscrawls: {
+        label: 'Cross-Crawls',
+        cue: 'Stand tall. Touch opposite elbow to raised knee at a steady, moderate rhythm.',
+        why: 'Cross-lateral movement fires signals across the corpus callosum, waking both hemispheres and driving oxygenated blood to the prefrontal cortex.'
+      },
+      squats: {
+        label: 'Bodyweight Squats',
+        cue: 'Feet shoulder-width apart. Smooth, controlled squats—elevate heart rate slightly without straining.',
+        why: 'Large muscle group activation increases cerebral blood flow, dopamine, and BDNF to clear morning sleep inertia.'
+      },
+      lunges: {
+        label: 'Alternating Lunges',
+        cue: 'Step forward smoothly, alternating legs. Keep your torso upright and breathing rhythmic.',
+        why: 'Dynamic balance engages cerebellar-cortical loops, sharpening physical presence and alertness.'
+      }
+    };
+
+    // =========================================================================
+    // 2. DAILY LOCALSTORAGE STATE
+    // =========================================================================
+    function getTodayKey() {
+      const now = new Date();
+      return `mindActivationStudio_v2_${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+    }
+
+    const STORAGE_KEY = getTodayKey();
+
+    function getDefaultState() {
+      return {
+        activeStep: 0,
+        completed: [false, false, false, false, false],
+        muted: false,
+        kineticExercise: 'crosscrawls',
+        breathMode: 'calm', // 'energize' | 'calm'
+        focalDotSize: 16,
+        outcome: '',
+        brainDump: '',
+        completedAt: null
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? { ...getDefaultState(), ...JSON.parse(raw) } : getDefaultState();
+      } catch (e) {
+        return getDefaultState();
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    let state = loadState();
+
+    // Runtime state
+    let timeRemaining = STEPS[state.activeStep].duration;
+    let timerRunning = false;
+    let timerInterval = null;
+
+    // Stage 1 Kinetic animation
+    let kineticInterval = null;
+    let kineticFrame = 0;
+
+    // Stage 2 Breath animation
+    let breathRaf = null;
+    let breathStartTime = null;
+    let lastBreathPhaseKey = '';
+
+    // Stage 3 Zen mode
+    let zenActive = false;
+
+    // Stage 5 Independent 2-Min Dump Sprint Timer
+    let dumpSprintRemaining = 120;
+    let dumpSprintRunning = false;
+    let dumpSprintInterval = null;
+
+    // =========================================================================
+    // 3. WEB AUDIO API CHIMES
+    // =========================================================================
+    let audioCtx = null;
+
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx) audioCtx = new Ctx();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playChime(type = 'step') {
+      if (state.muted) return;
+      try {
+        const ctx = getAudioCtx();
+        if (!ctx) return;
+        const now = ctx.currentTime;
+
+        if (type === 'phase') {
+          // Ultra-soft subtle tick/bell for breath phase transition
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(440, now);
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.exponentialRampToValueAtTime(0.04, now + 0.02);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.35);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now);
+          osc.stop(now + 0.38);
+          return;
+        }
+
+        const notes = type === 'complete'
+          ? [523.25, 659.25, 783.99, 1046.5]
+          : [528, 792];
+
+        notes.forEach((freq, idx) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, now + idx * 0.11);
+          gain.gain.setValueAtTime(0.0001, now + idx * 0.11);
+          gain.gain.exponentialRampToValueAtTime(0.11, now + idx * 0.11 + 0.03);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.11 + 1.6);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now + idx * 0.11);
+          osc.stop(now + idx * 0.11 + 1.7);
+        });
+      } catch (e) {}
+    }
+
+    // =========================================================================
+    // 4. DOM REFERENCES
+    // =========================================================================
+    const stepperBar = document.getElementById('stepperBar');
+    const progressBadge = document.getElementById('progressBadge');
+    const arcBadgeRight = document.getElementById('arcBadgeRight');
+    const arcBadgeLeft = document.getElementById('arcBadgeLeft');
+    const arcBadgePrefrontal = document.getElementById('arcBadgePrefrontal');
+    const stepNumberBadge = document.getElementById('stepNumberBadge');
+    const stepModeBadge = document.getElementById('stepModeBadge');
+    const stepTitle = document.getElementById('stepTitle');
+    const timerDisplay = document.getElementById('timerDisplay');
+    const timerToggleBtn = document.getElementById('timerToggleBtn');
+    const timerToggleText = document.getElementById('timerToggleText');
+    const timerResetBtn = document.getElementById('timerResetBtn');
+    const stepStage = document.getElementById('stepStage');
+    const stageCompleteCheckbox = document.getElementById('stageCompleteCheckbox');
+    const prevStepBtn = document.getElementById('prevStepBtn');
+    const nextStepBtn = document.getElementById('nextStepBtn');
+    const muteBtn = document.getElementById('muteBtn');
+    const soundOnIcon = document.getElementById('soundOnIcon');
+    const soundOffIcon = document.getElementById('soundOffIcon');
+    const muteLabel = document.getElementById('muteLabel');
+    const resetDayBtn = document.getElementById('resetDayBtn');
+    const resetModal = document.getElementById('resetModal');
+    const cancelResetBtn = document.getElementById('cancelResetBtn');
+    const confirmResetBtn = document.getElementById('confirmResetBtn');
+    const completionModal = document.getElementById('completionModal');
+    const closeCompletionBtn = document.getElementById('closeCompletionBtn');
+    const modalDoneBtn = document.getElementById('modalDoneBtn');
+    const modalCopyBtn = document.getElementById('modalCopyBtn');
+    const completionTimestamp = document.getElementById('completionTimestamp');
+    const summaryOutcome = document.getElementById('summaryOutcome');
+    const toast = document.getElementById('toast');
+    const zenOverlay = document.getElementById('zenOverlay');
+    const zenVisualHost = document.getElementById('zenVisualHost');
+    const zenTimerDisplay = document.getElementById('zenTimerDisplay');
+    const exitZenBtn = document.getElementById('exitZenBtn');
+
+    // =========================================================================
+    // 5. UTILITIES
+    // =========================================================================
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0');
+      toast.classList.add('opacity-100');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0');
+      }, 2100);
+    }
+
+    function copyToClipboard(text, confirmMsg = 'Copied to clipboard!') {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(confirmMsg);
+        return true;
+      } catch (e) {
+        showToast('Could not copy automatically');
+        return false;
+      } finally {
+        document.body.removeChild(ta);
+      }
+    }
+
+    function buildSummaryText() {
+      const dateStr = new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'short', day: 'numeric' });
+      return `Mind Activation Studio — ${dateStr}\n\nONE SPECIFIC OUTCOME (Next 60–90 min):\n${state.outcome || '(Not set)'}\n\n2-MINUTE BRAIN DUMP:\n${state.brainDump || '(No notes)'}`;
+    }
+
+    // =========================================================================
+    // 6. TIMER & ANIMATION CONTROLLER
+    // =========================================================================
+    function stopAllAnimations() {
+      if (breathRaf) { cancelAnimationFrame(breathRaf); breathRaf = null; }
+      if (kineticInterval) { clearInterval(kineticInterval); kineticInterval = null; }
+    }
+
+    function stopDumpSprint() {
+      dumpSprintRunning = false;
+      clearInterval(dumpSprintInterval);
+      dumpSprintInterval = null;
+      const btn = document.getElementById('dumpSprintBtn');
+      if (btn) btn.textContent = `Start 2-Min Dump (${formatTime(dumpSprintRemaining)})`;
+    }
+
+    function pauseTimer() {
+      timerRunning = false;
+      clearInterval(timerInterval);
+      timerInterval = null;
+      timerToggleText.textContent = 'Start';
+      stopAllAnimations();
+      updateKineticBeatVisual(false);
+    }
+
+    function resetTimer() {
+      pauseTimer();
+      timeRemaining = STEPS[state.activeStep].duration;
+      updateTimerUI();
+      updateOculomotorArc();
+      if (state.activeStep === 1) resetBreathVisual();
+    }
+
+    function startTimer() {
+      if (timeRemaining <= 0) timeRemaining = STEPS[state.activeStep].duration;
+      getAudioCtx();
+
+      timerRunning = true;
+      timerToggleText.textContent = 'Pause';
+      updateKineticBeatVisual(true);
+
+      if (state.activeStep === 0) startKineticFigureAnimation();
+      if (state.activeStep === 1) startBreathAnimation();
+
+      timerInterval = setInterval(() => {
+        timeRemaining = Math.max(0, timeRemaining - 1);
+        updateTimerUI();
+        updateOculomotorArc();
+
+        if (timeRemaining === 0) {
+          pauseTimer();
+          playChime('step');
+          if (!state.completed[state.activeStep]) {
+            toggleStepComplete(state.activeStep, true);
+          }
+          showToast(`${STEPS[state.activeStep].shortTitle} complete!`);
+        }
+      }, 1000);
+    }
+
+    function toggleTimer() {
+      if (timerRunning) pauseTimer();
+      else startTimer();
+    }
+
+    function updateTimerUI() {
+      const formatted = formatTime(timeRemaining);
+      timerDisplay.textContent = formatted;
+      if (zenActive) zenTimerDisplay.textContent = formatted;
+    }
+
+    // =========================================================================
+    // 7. STEPPER & HEMISPHERIC ARC UI
+    // =========================================================================
+    function updateArcBadges() {
+      const currentArc = STEPS[state.activeStep].arc;
+      const activeCls = 'px-2 py-0.5 rounded-full bg-amberGlow/20 border border-amberGlow/55 text-amberBright transition';
+      const inactiveCls = 'px-2 py-0.5 rounded-full bg-white/5 border border-white/10 text-purple-200/60 transition';
+      arcBadgeRight.className = currentArc === 'right' ? activeCls : inactiveCls;
+      arcBadgeLeft.className = (currentArc === 'left' ? activeCls : inactiveCls) + ' truncate';
+      arcBadgePrefrontal.className = (currentArc === 'prefrontal' ? activeCls : inactiveCls) + ' truncate';
+    }
+
+    function renderStepper() {
+      stepperBar.innerHTML = '';
+      const count = state.completed.filter(Boolean).length;
+      progressBadge.textContent = `${count}/5 Completed`;
+
+      STEPS.forEach((step, idx) => {
+        const isActive = idx === state.activeStep;
+        const isDone = state.completed[idx];
+
+        const pill = document.createElement('div');
+        pill.className = `step-pill rounded-2xl px-2.5 py-2 flex items-center gap-2 cursor-pointer select-none ${isActive ? 'active' : ''}`;
+
+        const cb = document.createElement('input');
+        cb.type = 'checkbox';
+        cb.className = 'custom-check';
+        cb.checked = isDone;
+        cb.addEventListener('click', (e) => {
+          e.stopPropagation();
+          toggleStepComplete(idx, cb.checked);
+        });
+
+        const info = document.createElement('div');
+        info.className = 'min-w-0 flex-1';
+        info.innerHTML = `
+          <div class="text-xs font-semibold truncate ${isDone ? 'text-purple-200/50 line-through' : 'text-white'}">${idx + 1}. ${step.shortTitle}</div>
+          <div class="text-[10px] text-purple-200/55 font-mono">${formatTime(step.duration)}</div>
+        `;
+
+        pill.appendChild(cb);
+        pill.appendChild(info);
+        pill.addEventListener('click', () => goToStep(idx));
+        stepperBar.appendChild(pill);
+      });
+    }
+
+    function toggleStepComplete(idx, checked) {
+      state.completed[idx] = checked;
+      const allDone = state.completed.every(Boolean);
+      if (allDone && !state.completedAt) {
+        state.completedAt = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+        playChime('complete');
+        setTimeout(openCompletionModal, 400);
+      } else if (!allDone) {
+        state.completedAt = null;
+      }
+      saveState();
+      renderStepper();
+      if (idx === state.activeStep) stageCompleteCheckbox.checked = checked;
+    }
+
+    function goToStep(idx) {
+      if (idx < 0 || idx >= STEPS.length) return;
+      pauseTimer();
+      stopDumpSprint();
+      state.activeStep = idx;
+      timeRemaining = STEPS[idx].duration;
+      saveState();
+      renderAll();
+    }
+
+    // =========================================================================
+    // 8. STAGE RENDERERS (SPLIT-PANE LAYOUT)
+    // =========================================================================
+    function renderStage() {
+      stopAllAnimations();
+      const step = STEPS[state.activeStep];
+      stepNumberBadge.textContent = `Step ${step.id + 1} of 5`;
+      stepModeBadge.textContent = step.mode;
+      stepTitle.textContent = step.title;
+      stageCompleteCheckbox.checked = state.completed[step.id];
+      prevStepBtn.disabled = step.id === 0;
+      nextStepBtn.disabled = step.id === STEPS.length - 1;
+      updateTimerUI();
+      updateArcBadges();
+
+      if (step.id === 0) renderStage1Kinetic();
+      else if (step.id === 1) renderStage2Breath();
+      else if (step.id === 2) renderStage3Panoramic();
+      else if (step.id === 3) renderStage4Oculomotor();
+      else if (step.id === 4) renderStage5Ignition();
+    }
+
+    // --- STAGE 1: KINETIC STATE SHIFT ---
+    function renderStage1Kinetic() {
+      const ex = KINETIC_EXERCISES[state.kineticExercise] || KINETIC_EXERCISES.crosscrawls;
+      stepStage.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center h-full">
+          <!-- Left: Animated SVG Figure -->
+          <div class="lg:col-span-6 flex flex-col items-center justify-center glass-subpanel rounded-2xl p-4 h-full min-h-[240px]">
+            <div class="relative w-48 h-48 flex items-center justify-center">
+              <div id="kineticBeatRing" class="absolute inset-1 rounded-full border-2 border-amberGlow/40 shadow-[0_0_28px_rgba(245,158,11,0.2)]"></div>
+              <div class="absolute inset-5 rounded-full border border-purple-400/20"></div>
+              <svg class="w-36 h-36 relative z-10" viewBox="0 0 160 160" fill="none">
+                <circle cx="80" cy="30" r="11" stroke="#FBBF24" stroke-width="3" fill="rgba(245,158,11,0.18)"/>
+                <line x1="80" y1="42" x2="80" y2="92" stroke="#F4F0FA" stroke-width="4" stroke-linecap="round"/>
+                <path id="armL" d="M80 52 L68 72 L86 84" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path id="armR" d="M80 52 L106 60 L118 45" stroke="#A78BFA" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path id="legL" d="M80 92 L68 122 L66 146" stroke="#A78BFA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                <path id="legR" d="M80 92 L98 86 L92 114" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span class="text-[11px] text-purple-200/60 mt-2">Moderate, rhythmic tempo — elevate heart rate gently</span>
+          </div>
+
+          <!-- Right: Movement Selector & Guidance -->
+          <div class="lg:col-span-6 flex flex-col justify-center gap-3.5">
+            <div>
+              <div class="text-xs font-medium text-purple-200/75 mb-2">Quick-Swap Movement</div>
+              <div class="flex flex-wrap gap-2">
+                ${Object.entries(KINETIC_EXERCISES).map(([key, item]) => `
+                  <button type="button" data-exercise="${key}"
+                    class="kinetic-pill px-3.5 py-2 rounded-xl text-xs font-medium border transition ${state.kineticExercise === key
+                      ? 'bg-amberGlow/20 border-amberGlow/65 text-amberBright'
+                      : 'bg-white/5 border-white/10 text-purple-200/80 hover:bg-white/10'}">
+                    ${item.label}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="glass-subpanel rounded-2xl p-4 space-y-2.5">
+              <div>
+                <div class="text-[10px] uppercase tracking-wider text-amberBright font-semibold mb-1">How to Do It</div>
+                <p class="text-sm text-white leading-relaxed">${ex.cue}</p>
+              </div>
+              <div class="pt-2 border-t border-white/10">
+                <div class="text-[10px] uppercase tracking-wider text-purple-300/70 font-semibold mb-1">Why It Works</div>
+                <p class="text-xs text-purple-200/80 leading-relaxed">${ex.why}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.querySelectorAll('.kinetic-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.kineticExercise = btn.dataset.exercise;
+          saveState();
+          renderStage1Kinetic();
+          if (timerRunning) {
+            updateKineticBeatVisual(true);
+            startKineticFigureAnimation();
+          }
+        });
+      });
+
+      applyKineticPose(0);
+    }
+
+    function updateKineticBeatVisual(active) {
+      const ring = document.getElementById('kineticBeatRing');
+      if (!ring) return;
+      ring.classList.toggle('beat-ring-active', active);
+    }
+
+    function applyKineticPose(phase) {
+      const armL = document.getElementById('armL');
+      const armR = document.getElementById('armR');
+      const legL = document.getElementById('legL');
+      const legR = document.getElementById('legR');
+      if (!armL) return;
+
+      if (state.kineticExercise === 'crosscrawls') {
+        if (phase === 0) {
+          armL.setAttribute('d', 'M80 52 L68 72 L86 84');
+          armR.setAttribute('d', 'M80 52 L106 60 L118 45');
+          legL.setAttribute('d', 'M80 92 L68 122 L66 146');
+          legR.setAttribute('d', 'M80 92 L98 86 L92 114');
+        } else {
+          armL.setAttribute('d', 'M80 52 L54 60 L42 45');
+          armR.setAttribute('d', 'M80 52 L92 72 L74 84');
+          legL.setAttribute('d', 'M80 92 L62 86 L68 114');
+          legR.setAttribute('d', 'M80 92 L92 122 L94 146');
+        }
+      } else if (state.kineticExercise === 'squats') {
+        if (phase === 0) {
+          armL.setAttribute('d', 'M80 52 L56 62 L44 62');
+          armR.setAttribute('d', 'M80 52 L104 62 L116 62');
+          legL.setAttribute('d', 'M80 92 L68 120 L66 146');
+          legR.setAttribute('d', 'M80 92 L92 120 L94 146');
+        } else {
+          armL.setAttribute('d', 'M80 62 L52 62 L38 56');
+          armR.setAttribute('d', 'M80 62 L108 62 L122 56');
+          legL.setAttribute('d', 'M80 100 L56 112 L64 146');
+          legR.setAttribute('d', 'M80 100 L104 112 L96 146');
+        }
+      } else {
+        if (phase === 0) {
+          armL.setAttribute('d', 'M80 52 L60 72 L52 88');
+          armR.setAttribute('d', 'M80 52 L100 72 L108 88');
+          legL.setAttribute('d', 'M80 92 L54 115 L52 146');
+          legR.setAttribute('d', 'M80 92 L104 122 L118 144');
+        } else {
+          armL.setAttribute('d', 'M80 52 L60 72 L52 88');
+          armR.setAttribute('d', 'M80 52 L100 72 L108 88');
+          legL.setAttribute('d', 'M80 92 L56 122 L42 144');
+          legR.setAttribute('d', 'M80 92 L106 115 L108 146');
+        }
+      }
+    }
+
+    function startKineticFigureAnimation() {
+      if (kineticInterval) clearInterval(kineticInterval);
+      kineticInterval = setInterval(() => {
+        kineticFrame = kineticFrame === 0 ? 1 : 0;
+        applyKineticPose(kineticFrame);
+      }, 600);
+    }
+
+    // --- STAGE 2: AUTONOMIC BREATH CALIBRATION (MAJOR CLARITY UPGRADE) ---
+    function renderStage2Breath() {
+      const isEnergize = state.breathMode === 'energize';
+
+      const howToBullets = isEnergize
+        ? `
+          <li class="flex items-start gap-2"><span class="text-amberBright font-bold">1.</span><span><strong>18 Brisk Nose Inhales:</strong> Take a sharp, rhythmic inhale through your nose (~1s), then let the exhale drop passively (~1s).</span></li>
+          <li class="flex items-start gap-2"><span class="text-amberBright font-bold">2.</span><span><strong>15s Relaxed Hold:</strong> After breath 18, exhale gently and rest in an effortless 15-second hold.</span></li>
+          <li class="flex items-start gap-2"><span class="text-amberBright font-bold">3.</span><span><strong>How it feels:</strong> Mild alertness and warmth—never force or strain. Repeat if time remains.</span></li>
+        `
+        : `
+          <li class="flex items-start gap-2"><span class="text-amberBright font-bold">1.</span><span><strong>Inhale #1 (Nose — Deep, ~2s):</strong> Fill your lungs about 75% full through your nose.</span></li>
+          <li class="flex items-start gap-2"><span class="text-amberBright font-bold">2.</span><span><strong>Inhale #2 (Nose — Top-Off, ~1s):</strong> Take one quick extra sniff through the nose to pop open lung alveoli (100%).</span></li>
+          <li class="flex items-start gap-2"><span class="text-amberBright font-bold">3.</span><span><strong>Long Exhale (Mouth — Slow, ~6s):</strong> Sigh out slowly and completely through your mouth until empty.</span></li>
+        `;
+
+      const timelineSegments = isEnergize
+        ? `
+          <div class="grid grid-cols-3 gap-1.5 w-full text-[10px]">
+            <div id="segEnInhale" class="rounded-lg px-2 py-1.5 bg-white/5 border border-white/10 text-center transition">
+              <div class="font-semibold text-white">Brisk Inhale</div>
+              <div class="text-purple-200/60">Nose • 1s</div>
+            </div>
+            <div id="segEnExhale" class="rounded-lg px-2 py-1.5 bg-white/5 border border-white/10 text-center transition">
+              <div class="font-semibold text-white">Passive Drop</div>
+              <div class="text-purple-200/60">Relax • 1s</div>
+            </div>
+            <div id="segEnHold" class="rounded-lg px-2 py-1.5 bg-white/5 border border-white/10 text-center transition">
+              <div class="font-semibold text-amberBright">Relaxed Hold</div>
+              <div class="text-purple-200/60">After 18 • 15s</div>
+            </div>
+          </div>
+        `
+        : `
+          <div class="grid grid-cols-3 gap-1.5 w-full text-[10px]">
+            <div id="segCalmIn1" class="rounded-lg px-2 py-1.5 bg-white/5 border border-white/10 text-center transition">
+              <div class="font-semibold text-white">A. Inhale #1</div>
+              <div class="text-purple-200/60">Nose 75% • 2s</div>
+            </div>
+            <div id="segCalmIn2" class="rounded-lg px-2 py-1.5 bg-white/5 border border-white/10 text-center transition">
+              <div class="font-semibold text-amberBright">B. Top-Off</div>
+              <div class="text-purple-200/60">Nose 100% • 1s</div>
+            </div>
+            <div id="segCalmEx" class="rounded-lg px-2 py-1.5 bg-white/5 border border-white/10 text-center transition">
+              <div class="font-semibold text-white">C. Long Exhale</div>
+              <div class="text-purple-200/60">Mouth • 6s</div>
+            </div>
+          </div>
+        `;
+
+      stepStage.innerHTML = `
+        <div class="flex flex-col gap-2.5 h-full min-h-0">
+          <!-- Prominent Banner: CHOOSE ONE MODE -->
+          <div class="flex items-center justify-center gap-2 px-3 py-1.5 rounded-xl bg-amberGlow/15 border border-amberGlow/45 text-xs text-amberBright font-medium shrink-0 text-center">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01" stroke-linecap="round"/>
+            </svg>
+            <span><strong>CHOOSE ONE MODE — Not Both.</strong> Match your breath to how you feel right now.</span>
+          </div>
+
+          <!-- Split Pane: Left Visual + Timeline | Right Mode Cards + How-To -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-3.5 flex-1 min-h-0 items-stretch">
+            <!-- Left: Interactive SVG Breathing Orb + Segmented Phase Timeline Bar -->
+            <div class="lg:col-span-6 glass-subpanel rounded-2xl p-3.5 flex flex-col items-center justify-between gap-2">
+              <div class="w-full flex items-center justify-between text-[11px]">
+                <span class="text-purple-200/70 font-medium">${isEnergize ? 'Bellows + Hold Visual' : 'Physiological Sigh Visual'}</span>
+                <span id="breathCycleDisplay" class="px-2.5 py-0.5 rounded-full bg-white/10 text-amberBright font-mono font-semibold">
+                  ${isEnergize ? 'Breath 0 / 18' : 'Cycle 1 of 6'}
+                </span>
+              </div>
+
+              <!-- Luminous Orb + Top-Off Flash Ring -->
+              <div class="relative w-40 h-40 sm:w-44 sm:h-44 flex items-center justify-center my-auto">
+                <div id="breathFlashHost" class="absolute inset-0 flex items-center justify-center pointer-events-none"></div>
+                <svg class="w-full h-full overflow-visible" viewBox="0 0 200 200">
+                  <defs>
+                    <radialGradient id="orbGrad" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.9"/>
+                      <stop offset="55%" stop-color="#9333EA" stop-opacity="0.75"/>
+                      <stop offset="100%" stop-color="#2B0F6B" stop-opacity="0.25"/>
+                    </radialGradient>
+                  </defs>
+                  <!-- Outer guide ring (100% capacity) -->
+                  <circle cx="100" cy="100" r="88" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1.5" stroke-dasharray="4 4"/>
+                  <!-- 75% guide ring for Physiological Sigh -->
+                  ${!isEnergize ? '<circle cx="100" cy="100" r="66" fill="none" stroke="rgba(251,191,36,0.22)" stroke-width="1"/>' : ''}
+                  <!-- Dynamic Breathing Orb -->
+                  <circle id="breathSvgOrb" cx="100" cy="100" r="46" fill="url(#orbGrad)" stroke="#FBBF24" stroke-width="1.5" stroke-opacity="0.65"/>
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-center pointer-events-none px-3">
+                  <span id="breathPhaseText" class="text-sm font-bold text-white drop-shadow">Press Start</span>
+                  <span id="breathSubText" class="text-[11px] text-amberBright/95 font-medium mt-0.5 leading-tight">
+                    ${isEnergize ? '18 Brisk + 15s Hold' : 'Double Inhale, Long Exhale'}
+                  </span>
+                </div>
+              </div>
+
+              <!-- Segmented Phase Timeline Bar -->
+              ${timelineSegments}
+            </div>
+
+            <!-- Right: Side-by-Side Mode Cards + Clear 3-Bullet Breakdown -->
+            <div class="lg:col-span-6 flex flex-col justify-between gap-2.5">
+              <!-- Two Mode Selector Cards -->
+              <div class="grid grid-cols-2 gap-2">
+                <button type="button" data-bmode="energize"
+                  class="breath-mode-btn text-left p-3 rounded-2xl border transition ${isEnergize
+                    ? 'bg-amberGlow/15 border-amberGlow/70 shadow-[0_0_18px_rgba(245,158,11,0.18)]'
+                    : 'bg-white/5 border-white/10 hover:bg-white/10'}">
+                  <div class="flex items-center justify-between mb-1">
+                    <span class="text-xs font-bold ${isEnergize ? 'text-amberBright' : 'text-white'}">Energize</span>
+                    <span class="w-2.5 h-2.5 rounded-full ${isEnergize ? 'bg-amberBright shadow-[0_0_8px_#FBBF24]' : 'bg-white/15'}"></span>
+                  </div>
+                  <p class="text-[11px] text-purple-200/75 leading-snug">Feeling groggy, heavy, or sluggish?</p>
+                </button>
+
+                <button type="button" data-bmode="calm"
+                  class="breath-mode-btn text-left p-3 rounded-2xl border transition ${!isEnergize
+                    ? 'bg-amberGlow/15 border-amberGlow/70 shadow-[0_0_18px_rgba(245,158,11,0.18)]'
+                    : 'bg-white/5 border-white/10 hover:bg-white/10'}">
+                  <div class="flex items-center justify-between mb-1">
+                    <span class="text-xs font-bold ${!isEnergize ? 'text-amberBright' : 'text-white'}">Calm & Ground</span>
+                    <span class="w-2.5 h-2.5 rounded-full ${!isEnergize ? 'bg-amberBright shadow-[0_0_8px_#FBBF24]' : 'bg-white/15'}"></span>
+                  </div>
+                  <p class="text-[11px] text-purple-200/75 leading-snug">Feeling wired, scattered, or tense?</p>
+                </button>
+              </div>
+
+              <!-- Textual "How to Do It" 3-Bullet Breakdown -->
+              <div class="glass-subpanel rounded-2xl p-3.5 flex-1 flex flex-col justify-center">
+                <div class="text-[10px] uppercase tracking-wider text-amberBright font-semibold mb-2">
+                  How to Do It — ${isEnergize ? 'Brisk Inhale + Hold' : 'Physiological Sigh'}
+                </div>
+                <ul class="space-y-2 text-xs text-purple-100/90 leading-relaxed">
+                  ${howToBullets}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.querySelectorAll('.breath-mode-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.breathMode = btn.dataset.bmode;
+          saveState();
+          const wasRunning = timerRunning;
+          if (wasRunning) pauseTimer();
+          renderStage2Breath();
+          if (wasRunning) startTimer();
+        });
+      });
+    }
+
+    function resetBreathVisual() {
+      lastBreathPhaseKey = '';
+      const orb = document.getElementById('breathSvgOrb');
+      const phaseText = document.getElementById('breathPhaseText');
+      const subText = document.getElementById('breathSubText');
+      if (orb) orb.setAttribute('r', '46');
+      if (phaseText) phaseText.textContent = 'Press Start';
+      if (subText) subText.textContent = state.breathMode === 'energize' ? '18 Brisk + 15s Hold' : 'Double Inhale, Long Exhale';
+      highlightTimelineSeg(null);
+    }
+
+    function highlightTimelineSeg(activeId) {
+      const ids = ['segEnInhale', 'segEnExhale', 'segEnHold', 'segCalmIn1', 'segCalmIn2', 'segCalmEx'];
+      ids.forEach(id => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        if (id === activeId) {
+          el.classList.add('bg-amberGlow/25', 'border-amberGlow/75', 'shadow-[0_0_12px_rgba(245,158,11,0.25)]');
+          el.classList.remove('bg-white/5', 'border-white/10');
+        } else {
+          el.classList.remove('bg-amberGlow/25', 'border-amberGlow/75', 'shadow-[0_0_12px_rgba(245,158,11,0.25)]');
+          el.classList.add('bg-white/5', 'border-white/10');
+        }
+      });
+    }
+
+    function triggerAmberRingFlash() {
+      const host = document.getElementById('breathFlashHost');
+      if (!host) return;
+      const ring = document.createElement('div');
+      ring.className = 'amber-flash-ring w-36 h-36 rounded-full border-2 border-amberBright shadow-[0_0_24px_#FBBF24]';
+      host.innerHTML = '';
+      host.appendChild(ring);
+    }
+
+    function startBreathAnimation() {
+      breathStartTime = performance.now();
+      lastBreathPhaseKey = '';
+
+      function tick(now) {
+        if (!timerRunning || state.activeStep !== 1) return;
+        const elapsed = (now - breathStartTime) / 1000;
+        const orb = document.getElementById('breathSvgOrb');
+        const phaseText = document.getElementById('breathPhaseText');
+        const subText = document.getElementById('breathSubText');
+        const cycleDisp = document.getElementById('breathCycleDisplay');
+        if (!orb) return;
+
+        if (state.breathMode === 'energize') {
+          // 18 brisk breaths (1s nose inhale + 1s passive release = 36s) + 15s relaxed hold = 51s round
+          const roundDur = 51;
+          const t = elapsed % roundDur;
+          const roundIdx = Math.floor(elapsed / roundDur);
+
+          if (t < 36) {
+            const breathNum = Math.floor(t / 2) + 1;
+            const bt = t % 2;
+            cycleDisp.textContent = `Breath ${breathNum} / 18`;
+
+            if (bt < 1.0) {
+              const p = bt / 1.0;
+              orb.setAttribute('r', (44 + p * 40).toFixed(1)); // 44 -> 84
+              phaseText.textContent = 'Brisk Inhale';
+              subText.textContent = 'Sharp nose inhale';
+              highlightTimelineSeg('segEnInhale');
+              const key = `en_in_${roundIdx}_${breathNum}`;
+              if (key !== lastBreathPhaseKey) { lastBreathPhaseKey = key; }
+            } else {
+              const p = (bt - 1.0) / 1.0;
+              orb.setAttribute('r', (84 - p * 40).toFixed(1)); // 84 -> 44
+              phaseText.textContent = 'Passive Release';
+              subText.textContent = 'Let air drop naturally';
+              highlightTimelineSeg('segEnExhale');
+            }
+          } else {
+            const holdRem = Math.ceil(roundDur - t);
+            orb.setAttribute('r', '56');
+            phaseText.textContent = `Hold — ${holdRem}s`;
+            subText.textContent = 'Exhale gently & rest';
+            cycleDisp.textContent = `Hold (${holdRem}s)`;
+            highlightTimelineSeg('segEnHold');
+            const key = `en_hold_${roundIdx}`;
+            if (key !== lastBreathPhaseKey) {
+              lastBreathPhaseKey = key;
+              playChime('phase');
+              triggerAmberRingFlash();
+            }
+          }
+        } else {
+          // Physiological Sigh: 2s Inhale #1 (75%) -> 1s Top-Off (100% + flash) -> 6s Long Exhale = 9s cycle
+          const cycleDur = 9;
+          const t = elapsed % cycleDur;
+          const cycleNum = Math.floor(elapsed / cycleDur) + 1;
+          cycleDisp.textContent = `Cycle ${Math.min(cycleNum, 6)} of 6`;
+
+          if (t < 2.0) {
+            const p = t / 2.0;
+            orb.setAttribute('r', (40 + p * 26).toFixed(1)); // 40 -> 66 (75%)
+            phaseText.textContent = 'Inhale #1';
+            subText.textContent = 'Nose — Deep (75%)';
+            highlightTimelineSeg('segCalmIn1');
+            const key = `calm_in1_${cycleNum}`;
+            if (key !== lastBreathPhaseKey) { lastBreathPhaseKey = key; }
+          } else if (t < 3.0) {
+            const p = (t - 2.0) / 1.0;
+            orb.setAttribute('r', (66 + p * 22).toFixed(1)); // 66 -> 88 (100%)
+            phaseText.textContent = 'Inhale #2 (Top-Off)';
+            subText.textContent = 'Sniff in a little extra air!';
+            highlightTimelineSeg('segCalmIn2');
+            const key = `calm_in2_${cycleNum}`;
+            if (key !== lastBreathPhaseKey) {
+              lastBreathPhaseKey = key;
+              playChime('phase');
+              triggerAmberRingFlash();
+            }
+          } else {
+            const p = (t - 3.0) / 6.0;
+            orb.setAttribute('r', (88 - p * 48).toFixed(1)); // 88 -> 40
+            phaseText.textContent = 'Long Exhale';
+            subText.textContent = 'Mouth — Slow & Empty';
+            highlightTimelineSeg('segCalmEx');
+            const key = `calm_ex_${cycleNum}`;
+            if (key !== lastBreathPhaseKey) { lastBreathPhaseKey = key; }
+          }
+        }
+
+        breathRaf = requestAnimationFrame(tick);
+      }
+
+      breathRaf = requestAnimationFrame(tick);
+    }
+
+    // --- STAGE 3: PANORAMIC VISUAL WIDENING ---
+    function getPanoramicVisualHTML() {
+      return `
+        <div class="relative w-full h-full min-h-[220px] rounded-2xl bg-obsidian/90 border border-white/10 overflow-hidden flex items-center justify-center">
+          <div class="peripheral-marker absolute left-4 sm:left-7 top-1/2 -translate-y-1/2 w-5 h-24 rounded-full bg-gradient-to-b from-transparent via-amberGlow/75 to-transparent blur-sm"></div>
+          <div class="absolute left-5 sm:left-8 top-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-amberBright"></div>
+
+          <div class="peripheral-marker absolute right-4 sm:right-7 top-1/2 -translate-y-1/2 w-5 h-24 rounded-full bg-gradient-to-b from-transparent via-purple-400/75 to-transparent blur-sm" style="animation-delay: 1.5s;"></div>
+          <div class="absolute right-5 sm:right-8 top-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-purple-300"></div>
+
+          <svg class="w-full h-full max-w-2xl" viewBox="0 0 600 260" fill="none">
+            <line x1="24" y1="130" x2="576" y2="130" stroke="rgba(255,255,255,0.07)" stroke-width="1" stroke-dasharray="4 6"/>
+            <ellipse class="horizon-ring" cx="300" cy="130" rx="145" ry="66" stroke="rgba(245,158,11,0.45)" stroke-width="1.5"/>
+            <ellipse class="horizon-ring horizon-ring-delay-1" cx="300" cy="130" rx="145" ry="66" stroke="rgba(167,139,250,0.4)" stroke-width="1.5"/>
+            <ellipse class="horizon-ring horizon-ring-delay-2" cx="300" cy="130" rx="145" ry="66" stroke="rgba(251,191,36,0.3)" stroke-width="1.2"/>
+            <circle cx="300" cy="130" r="18" fill="rgba(245,158,11,0.1)"/>
+          </svg>
+        </div>
+      `;
+    }
+
+    function renderStage3Panoramic() {
+      stepStage.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center h-full">
+          <div class="lg:col-span-8 h-full min-h-[230px]">
+            ${getPanoramicVisualHTML()}
+          </div>
+          <div class="lg:col-span-4 flex flex-col justify-center gap-3">
+            <div class="glass-subpanel rounded-2xl p-4 space-y-2.5">
+              <div class="text-[10px] uppercase tracking-wider text-amberBright font-semibold">Peripheral Gazing Cue</div>
+              <p class="text-sm text-white leading-relaxed">
+                Soften your gaze toward the center without locking onto any single point. Simultaneously notice both the <span class="text-amberBright font-medium">left</span> and <span class="text-purple-300 font-medium">right</span> edge markers.
+              </p>
+              <p class="text-xs text-purple-200/70 leading-relaxed">
+                Panoramic vision quiets threat-vigilance circuits and opens your right hemisphere's broad, unhurried context.
+              </p>
+            </div>
+            <button id="zenExpandBtn" type="button" class="w-full py-2.5 px-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-semibold text-white flex items-center justify-center gap-2 transition">
+              <svg class="w-4 h-4 text-amberBright" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Zen Expand (Fullscreen)
+            </button>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('zenExpandBtn').addEventListener('click', () => {
+        zenActive = true;
+        zenVisualHost.innerHTML = getPanoramicVisualHTML();
+        zenTimerDisplay.textContent = formatTime(timeRemaining);
+        zenOverlay.classList.remove('hidden');
+      });
+    }
+
+    exitZenBtn.addEventListener('click', () => {
+      zenActive = false;
+      zenOverlay.classList.add('hidden');
+      zenVisualHost.innerHTML = '';
+    });
+
+    // --- STAGE 4: OCULOMOTOR NARROWING ---
+    function renderStage4Oculomotor() {
+      stepStage.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center h-full">
+          <!-- Left: Minimal Dark Focal Canvas -->
+          <div class="lg:col-span-8 h-full min-h-[230px] rounded-2xl bg-[#040107] border border-white/10 relative flex items-center justify-center overflow-hidden">
+            <svg class="absolute w-52 h-52 -rotate-90 pointer-events-none" viewBox="0 0 200 200">
+              <circle cx="100" cy="100" r="92" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1.5"/>
+              <circle id="oculomotorArc" cx="100" cy="100" r="92" fill="none" stroke="rgba(251,191,36,0.42)" stroke-width="1.75"
+                stroke-dasharray="578.05" stroke-dashoffset="0" stroke-linecap="round" style="transition: stroke-dashoffset 0.9s linear;"/>
+            </svg>
+            <div id="amberFocalDot" class="focal-dot rounded-full transition-all duration-150"
+              style="width: ${state.focalDotSize}px; height: ${state.focalDotSize}px;"></div>
+          </div>
+
+          <!-- Right: Controls & Guidance -->
+          <div class="lg:col-span-4 flex flex-col justify-center gap-3">
+            <div class="glass-subpanel rounded-2xl p-4 space-y-2.5">
+              <div class="text-[10px] uppercase tracking-wider text-amberBright font-semibold">Single-Point Focus</div>
+              <p class="text-sm text-white leading-relaxed">
+                Hold a steady, relaxed gaze on the glowing amber dot for 60 seconds. A gentle chime will sound at 0:00.
+              </p>
+              <p class="text-xs text-purple-200/70 leading-relaxed">
+                Visual focus and cognitive focus share overlapping frontal circuitry—this physically recruits left-hemisphere analytical precision.
+              </p>
+            </div>
+
+            <div class="glass-subpanel rounded-2xl p-3.5 flex items-center justify-between gap-3">
+              <span class="text-xs font-medium text-purple-200/85">Dot Size</span>
+              <input id="dotSizeSlider" type="range" min="10" max="28" value="${state.focalDotSize}"
+                class="flex-1 accent-amber-500 cursor-pointer" />
+              <span id="dotSizeVal" class="text-xs font-mono text-amberBright w-10 text-right">${state.focalDotSize}px</span>
+            </div>
+          </div>
+        </div>
+      `;
+
+      updateOculomotorArc();
+
+      document.getElementById('dotSizeSlider').addEventListener('input', (e) => {
+        state.focalDotSize = Number(e.target.value);
+        saveState();
+        const dot = document.getElementById('amberFocalDot');
+        const val = document.getElementById('dotSizeVal');
+        if (dot) {
+          dot.style.width = `${state.focalDotSize}px`;
+          dot.style.height = `${state.focalDotSize}px`;
+        }
+        if (val) val.textContent = `${state.focalDotSize}px`;
+      });
+    }
+
+    function updateOculomotorArc() {
+      const arc = document.getElementById('oculomotorArc');
+      if (!arc || state.activeStep !== 3) return;
+      const circumference = 578.05;
+      const total = STEPS[3].duration;
+      const progress = (total - timeRemaining) / total;
+      arc.style.strokeDashoffset = (circumference * (1 - progress)).toFixed(2);
+    }
+
+    // --- STAGE 5: COGNITIVE IGNITION (MAJOR CLARITY UPGRADE) ---
+    function countWords(str) {
+      const trimmed = str.trim();
+      return trimmed ? trimmed.split(/\s+/).length : 0;
+    }
+
+    function renderStage5Ignition() {
+      stepStage.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-3.5 h-full min-h-0 items-stretch">
+          <!-- Left: Compact Inline Brain Dump Guide + Toggleable Example Drawer -->
+          <div class="lg:col-span-5 flex flex-col gap-2.5 justify-between">
+            <div class="glass-subpanel rounded-2xl p-3.5 space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] uppercase tracking-wider text-amberBright font-semibold">What Is a Brain Dump?</span>
+                <button id="toggleExampleBtn" type="button"
+                  class="px-2.5 py-1 rounded-lg bg-amberGlow/15 hover:bg-amberGlow/25 border border-amberGlow/45 text-[11px] font-semibold text-amberBright transition">
+                  See Example
+                </button>
+              </div>
+              <p class="text-xs text-purple-100/90 leading-relaxed">
+                For 2 minutes, empty everything in your head about your target task—raw fragments, half-ideas, questions, first steps. <strong>Fast and messy. Zero editing.</strong>
+              </p>
+              <p class="text-[11px] text-purple-200/65 leading-relaxed">
+                This clears working memory and breaks "blank page" friction so your prefrontal cortex launches straight into action.
+              </p>
+            </div>
+
+            <!-- Collapsible Concrete Example Drawer -->
+            <div id="exampleDrawer" class="hidden glass-subpanel rounded-2xl p-3.5 border border-amberGlow/35 space-y-2 bg-obsidian/80">
+              <div class="text-[10px] uppercase tracking-wider text-amberBright font-semibold">Realistic Example</div>
+              <div class="text-xs">
+                <span class="text-purple-200/70">One Outcome:</span>
+                <span class="text-white font-medium"> "Outline my talk on interpersonal giving"</span>
+              </div>
+              <div class="text-[11px] text-purple-100/85 font-mono bg-black/40 rounded-xl p-2.5 leading-relaxed">
+                - start with the feeling of being drained vs energized<br/>
+                - mention right brain relational connection<br/>
+                - need a real-life story from last week<br/>
+                - don't over-explain the theory early<br/>
+                - first step: write 3 bullet headers
+              </div>
+            </div>
+
+            <!-- 2-Minute Sprint Timer Control -->
+            <div class="glass-subpanel rounded-2xl p-3 flex items-center justify-between gap-2 mt-auto">
+              <div>
+                <div class="text-xs font-semibold text-white">2-Minute Dump Sprint</div>
+                <div class="text-[11px] text-purple-200/60">Dedicated sprint timer for writing</div>
+              </div>
+              <button id="dumpSprintBtn" type="button" class="amber-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold shrink-0">
+                ${dumpSprintRunning ? `Pause (${formatTime(dumpSprintRemaining)})` : `Start 2-Min Dump (${formatTime(dumpSprintRemaining)})`}
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Auto-Saving Outcome & Brain Dump Inputs -->
+          <div class="lg:col-span-7 flex flex-col gap-2.5 min-h-0">
+            <div>
+              <label for="outcomeInput" class="block text-xs font-semibold text-amberBright mb-1">
+                1. One Specific Outcome (next 60–90 min)
+              </label>
+              <input id="outcomeInput" type="text"
+                placeholder="e.g., Outline my talk on interpersonal giving..."
+                value="${state.outcome.replace(/"/g, '&quot;')}"
+                class="w-full px-3.5 py-2 rounded-xl bg-obsidian/85 border border-white/15 focus:border-amberGlow/70 focus:outline-none text-sm text-white placeholder-purple-200/35 transition" />
+            </div>
+
+            <div class="flex-1 flex flex-col min-h-0">
+              <div class="flex items-center justify-between mb-1">
+                <label for="brainDumpInput" class="text-xs font-semibold text-purple-100">
+                  2. 2-Minute Rapid Brain Dump
+                </label>
+                <div class="flex items-center gap-3 text-[11px] text-purple-200/60">
+                  <span id="wordCountDisplay">${countWords(state.brainDump)} words</span>
+                  <span>• Auto-saved</span>
+                </div>
+              </div>
+              <textarea id="brainDumpInput"
+                placeholder="Type fast and messy—raw thoughts, questions, first micro-steps..."
+                class="w-full flex-1 min-h-[120px] px-3.5 py-2.5 rounded-xl bg-obsidian/85 border border-white/15 focus:border-amberGlow/70 focus:outline-none text-sm text-purple-50 placeholder-purple-200/35 resize-none leading-relaxed transition">${state.brainDump}</textarea>
+            </div>
+
+            <div class="flex justify-end">
+              <button id="copyDumpBtn" type="button"
+                class="px-3.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-semibold text-white flex items-center gap-1.5 transition">
+                <svg class="w-3.5 h-3.5 text-amberBright" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                  <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/>
+                </svg>
+                <span id="copyDumpLabel">Copy to Clipboard</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      // Toggle Example Drawer
+      const toggleExampleBtn = document.getElementById('toggleExampleBtn');
+      const exampleDrawer = document.getElementById('exampleDrawer');
+      toggleExampleBtn.addEventListener('click', () => {
+        const isHidden = exampleDrawer.classList.toggle('hidden');
+        toggleExampleBtn.textContent = isHidden ? 'See Example' : 'Hide Example';
+      });
+
+      // Auto-save Outcome
+      document.getElementById('outcomeInput').addEventListener('input', (e) => {
+        state.outcome = e.target.value;
+        saveState();
+      });
+
+      // Auto-save Brain Dump + Word Count
+      const wordCountDisplay = document.getElementById('wordCountDisplay');
+      document.getElementById('brainDumpInput').addEventListener('input', (e) => {
+        state.brainDump = e.target.value;
+        wordCountDisplay.textContent = `${countWords(state.brainDump)} words`;
+        saveState();
+      });
+
+      // Independent 2-Min Dump Sprint Timer
+      const dumpSprintBtn = document.getElementById('dumpSprintBtn');
+      dumpSprintBtn.addEventListener('click', () => {
+        getAudioCtx();
+        if (dumpSprintRunning) {
+          stopDumpSprint();
+        } else {
+          if (dumpSprintRemaining <= 0) dumpSprintRemaining = 120;
+          dumpSprintRunning = true;
+          dumpSprintBtn.textContent = `Pause (${formatTime(dumpSprintRemaining)})`;
+          document.getElementById('brainDumpInput').focus();
+          dumpSprintInterval = setInterval(() => {
+            dumpSprintRemaining = Math.max(0, dumpSprintRemaining - 1);
+            const btn = document.getElementById('dumpSprintBtn');
+            if (btn) btn.textContent = `Pause (${formatTime(dumpSprintRemaining)})`;
+            if (dumpSprintRemaining === 0) {
+              stopDumpSprint();
+              playChime('step');
+              showToast('2-Minute Brain Dump complete!');
+            }
+          }, 1000);
+        }
+      });
+
+      // Copy to Clipboard with "Copied!" confirmation
+      const copyDumpBtn = document.getElementById('copyDumpBtn');
+      const copyDumpLabel = document.getElementById('copyDumpLabel');
+      copyDumpBtn.addEventListener('click', () => {
+        if (copyToClipboard(buildSummaryText(), 'Copied!')) {
+          copyDumpLabel.textContent = 'Copied!';
+          setTimeout(() => {
+            if (document.getElementById('copyDumpLabel')) {
+              document.getElementById('copyDumpLabel').textContent = 'Copy to Clipboard';
+            }
+          }, 1800);
+        }
+      });
+    }
+
+    // =========================================================================
+    // 9. MODALS, MUTE & GLOBAL EVENTS
+    // =========================================================================
+    function updateMuteUI() {
+      soundOnIcon.classList.toggle('hidden', state.muted);
+      soundOffIcon.classList.toggle('hidden', !state.muted);
+      muteLabel.textContent = state.muted ? 'Muted' : 'Chimes On';
+    }
+
+    function openCompletionModal() {
+      completionTimestamp.textContent = `All 5 stages completed today at ${state.completedAt || new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}`;
+      summaryOutcome.textContent = state.outcome.trim() || 'No specific outcome entered yet.';
+      completionModal.classList.remove('hidden');
+      completionModal.classList.add('flex');
+    }
+
+    function closeCompletionModal() {
+      completionModal.classList.add('hidden');
+      completionModal.classList.remove('flex');
+    }
+
+    function performDayReset() {
+      pauseTimer();
+      stopDumpSprint();
+      dumpSprintRemaining = 120;
+      state = getDefaultState();
+      timeRemaining = STEPS[0].duration;
+      saveState();
+      closeCompletionModal();
+      resetModal.classList.add('hidden');
+      resetModal.classList.remove('flex');
+      renderAll();
+      showToast('Session reset for today');
+    }
+
+    timerToggleBtn.addEventListener('click', toggleTimer);
+    timerResetBtn.addEventListener('click', resetTimer);
+    stageCompleteCheckbox.addEventListener('change', (e) => toggleStepComplete(state.activeStep, e.target.checked));
+    prevStepBtn.addEventListener('click', () => goToStep(state.activeStep - 1));
+    nextStepBtn.addEventListener('click', () => goToStep(state.activeStep + 1));
+
+    muteBtn.addEventListener('click', () => {
+      state.muted = !state.muted;
+      saveState();
+      updateMuteUI();
+    });
+
+    resetDayBtn.addEventListener('click', () => {
+      resetModal.classList.remove('hidden');
+      resetModal.classList.add('flex');
+    });
+    cancelResetBtn.addEventListener('click', () => {
+      resetModal.classList.add('hidden');
+      resetModal.classList.remove('flex');
+    });
+    confirmResetBtn.addEventListener('click', performDayReset);
+
+    closeCompletionBtn.addEventListener('click', closeCompletionModal);
+    modalDoneBtn.addEventListener('click', closeCompletionModal);
+    modalCopyBtn.addEventListener('click', () => copyToClipboard(buildSummaryText(), 'Summary copied!'));
+
+    document.addEventListener('keydown', (e) => {
+      const tag = document.activeElement?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+      if (e.code === 'Space') { e.preventDefault(); toggleTimer(); }
+      else if (e.code === 'ArrowRight') { e.preventDefault(); goToStep(state.activeStep + 1); }
+      else if (e.code === 'ArrowLeft') { e.preventDefault(); goToStep(state.activeStep - 1); }
+      else if (e.code === 'Escape' && zenActive) { exitZenBtn.click(); }
+    });
+
+    function renderAll() {
+      updateMuteUI();
+      renderStepper();
+      renderStage();
+    }
+
+    window.addEventListener('load', renderAll);
+  </script>
+</body>
+</html>

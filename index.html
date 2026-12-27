@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#07010A" />
+  <meta name="description" content="10-Minute Morning Mind Activation Protocol — Flip Your On Switch" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Mind Activator" />
+  <title>Mind Activation Studio</title>
+
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- 1. TOP APP BAR -->
+    <header class="top-bar">
+      <div class="brand">
+        <div class="logo-ring">
+          <img src="./icons/logo.png" alt="Mind Activation Studio logo" class="app-logo" />
+        </div>
+        <div class="brand-text">
+          <h1 class="brand-title">Mind Activation Studio</h1>
+          <p class="brand-subtitle">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="progressBadge">0/5 Completed</span>
+            <span id="streakBadge" class="streak-chip hidden"></span>
+          </p>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <button id="installBtn" type="button" class="icon-btn install-accent hidden" aria-label="Install app" title="Install app">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3v12" />
+            <path d="M7 10l5 5 5-5" />
+            <path d="M5 21h14" />
+          </svg>
+        </button>
+
+        <button id="muteBtn" type="button" class="icon-btn" aria-label="Toggle chimes" title="Toggle chimes">
+          <svg id="soundOnIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <path d="M15.54 8.46a5 5 0 010 7.07" />
+            <path d="M19.07 4.93a10 10 0 010 14.14" />
+          </svg>
+          <svg id="soundOffIcon" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <line x1="23" y1="9" x2="17" y2="15" />
+            <line x1="17" y1="9" x2="23" y2="15" />
+          </svg>
+        </button>
+
+        <button id="resetDayBtn" type="button" class="icon-btn danger" aria-label="Reset today" title="Reset today">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12a9 9 0 109-9 9.75 9.75 0 00-6.74 2.74L3 8" />
+            <path d="M3 3v5h5" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- 2. COMPACT HEMISPHERIC STEPPER -->
+    <section class="stepper-section" aria-label="Protocol stages">
+      <div class="arc-track-row">
+        <span id="arcActiveLabel" class="arc-label">Right: Broad / Embodied</span>
+        <div class="arc-segments" aria-hidden="true">
+          <span id="arcSegRight" class="arc-seg seg-right active"></span>
+          <span id="arcSegLeft" class="arc-seg seg-left"></span>
+          <span id="arcSegPrefrontal" class="arc-seg seg-prefrontal"></span>
+        </div>
+      </div>
+      <div id="stepperBar" class="stepper-bar"></div>
+    </section>
+
+    <!-- 3. SCROLLABLE MAIN STAGE -->
+    <main id="stageViewport" class="stage-viewport">
+      <div class="stage-header">
+        <div class="stage-meta">
+          <span id="stepNumberBadge" class="stage-step-badge">Step 1 of 5</span>
+          <span class="stage-sep" aria-hidden="true">•</span>
+          <span id="stepModeBadge" class="stage-mode-badge">Right: Broad / Embodied</span>
+        </div>
+        <h2 id="stepTitle" class="stage-title">Kinetic State Shift</h2>
+      </div>
+
+      <div id="stepStage" class="step-stage"></div>
+    </main>
+
+    <!-- 4. THUMB-ZONE BOTTOM DOCK -->
+    <footer id="bottomDock" class="bottom-dock">
+      <div class="dock-primary-row">
+        <div class="timer-pill">
+          <span id="timerDisplay" class="timer-display">02:00</span>
+        </div>
+
+        <button id="timerResetBtn" type="button" class="dock-icon-btn" aria-label="Reset step timer" title="Reset step timer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12a9 9 0 109-9 9.75 9.75 0 00-6.74 2.74L3 8" />
+            <path d="M3 3v5h5" />
+          </svg>
+        </button>
+
+        <button id="timerToggleBtn" type="button" class="amber-btn timer-toggle-btn">
+          <span id="timerToggleText">Start</span>
+        </button>
+
+        <button id="stageCompleteBtn" type="button" class="dock-icon-btn" aria-label="Mark stage complete" aria-pressed="false" title="Mark stage complete">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="dock-nav-row" aria-label="Stage navigation">
+        <button id="prevStepBtn" type="button" class="nav-btn">← Previous</button>
+        <span id="dockStepIndicator" class="dock-step-indicator">1 / 5</span>
+        <button id="nextStepBtn" type="button" class="nav-btn next">Next →</button>
+      </nav>
+    </footer>
+  </div>
+
+  <!-- COMPLETION SHEET -->
+  <div id="completionModal" class="sheet-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="completionTitle">
+    <div class="sheet-card amber-border">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <button id="closeCompletionBtn" type="button" class="sheet-close" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="sheet-hero">
+        <img src="./icons/logo.png" alt="Mind Activation Studio logo" class="sheet-logo" />
+        <div>
+          <h3 id="completionTitle" class="sheet-title">Your "On Switch" Is Active</h3>
+          <p id="completionTimestamp" class="sheet-subtitle">All 5 stages completed today</p>
+        </div>
+      </div>
+
+      <p class="sheet-body">
+        You've transitioned smoothly from embodied broad awareness to narrow focus and executive clarity. You're ready for deep work.
+      </p>
+
+      <div class="card-sub">
+        <div class="eyebrow">Your Primary Outcome (Next 60–90 Min)</div>
+        <p id="summaryOutcome" class="body-text">No outcome entered yet.</p>
+      </div>
+
+      <p id="completionStreakLine" class="sheet-subtitle hidden" style="margin-top: 12px;"></p>
+
+      <div id="completionActions" class="sheet-actions">
+        <button id="modalCopyBtn" type="button" class="ghost-btn">Copy Summary</button>
+        <button id="modalShareBtn" type="button" class="ghost-btn hidden">Share</button>
+        <button id="modalDoneBtn" type="button" class="amber-btn" style="min-height: 46px; grid-column: 1 / -1;">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESET CONFIRMATION SHEET -->
+  <div id="resetModal" class="sheet-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="resetTitle">
+    <div class="sheet-card">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <h3 id="resetTitle" class="sheet-title" style="margin-bottom: 8px;">Reset Today's Progress?</h3>
+      <p class="sheet-body">
+        This clears all 5 check-offs, resets timers, and clears today's Cognitive Ignition notes.
+      </p>
+      <div class="sheet-actions single-end">
+        <button id="cancelResetBtn" type="button" class="ghost-btn">Cancel</button>
+        <button id="confirmResetBtn" type="button" class="danger-btn">Reset Day</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- iOS INSTALL GUIDE SHEET -->
+  <div id="installModal" class="sheet-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="installTitle">
+    <div class="sheet-card amber-border">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <button id="closeInstallBtn" type="button" class="sheet-close" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="sheet-hero">
+        <img src="./icons/logo.png" alt="Mind Activation Studio logo" class="sheet-logo" />
+        <div>
+          <h3 id="installTitle" class="sheet-title">Add to Home Screen</h3>
+          <p class="sheet-subtitle">Install for full-screen offline use</p>
+        </div>
+      </div>
+
+      <ol class="install-steps">
+        <li>
+          <span class="install-step-num">1</span>
+          <span>Tap the <strong>Share</strong> button in Safari's toolbar (square with an arrow pointing up).</span>
+        </li>
+        <li>
+          <span class="install-step-num">2</span>
+          <span>Scroll down and tap <strong>Add to Home Screen</strong>.</span>
+        </li>
+        <li>
+          <span class="install-step-num">3</span>
+          <span>Tap <strong>Add</strong> in the top-right corner to launch it like a native app.</span>
+        </li>
+      </ol>
+
+      <div style="margin-top: 16px;">
+        <button id="dismissInstallBtn" type="button" class="amber-btn full-width" style="min-height: 46px;">Got It</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- ZEN MODE FULLSCREEN OVERLAY (STAGE 3) -->
+  <div id="zenOverlay" class="zen-overlay hidden">
+    <div class="zen-top-bar">
+      <span id="zenTimerDisplay" class="zen-timer">02:00</span>
+      <button id="exitZenBtn" type="button" class="zen-exit-btn">Exit Zen</button>
+    </div>
+    <div id="zenVisualHost" class="zen-visual-host"></div>
+    <p class="zen-cue">Soften your gaze • Notice both the far left and far right glowing edges simultaneously</p>
+  </div>
+
+  <script src="./js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+{
+  "id": "./",
+  "name": "Mind Activation Studio",
+  "short_name": "Mind Activator",
+  "description": "10-Minute Morning Mind Activation Protocol — Flip Your On Switch",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#07010A",
+  "theme_color": "#07010A",
+  "categories": [
+    "health",
+    "lifestyle",
+    "productivity",
+    "wellness"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192-maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Start Morning Protocol",
+      "short_name": "Start",
+      "description": "Open Step 1: Kinetic State Shift",
+      "url": "./index.html#step-1",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Cognitive Brain Dump",
+      "short_name": "Brain Dump",
+      "description": "Jump straight to Step 5: Cognitive Ignition",
+      "url": "./index.html#step-5",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
